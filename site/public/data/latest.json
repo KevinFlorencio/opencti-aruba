@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-21T18:18:20.707497Z",
+  "generated_at": "2026-11-22T00:18:04.017076Z",
   "platform": {
     "status": "online",
     "version": "7.261103.0",
     "misp_status": "online"
   },
   "kpis": {
-    "reports": 31,
-    "indicators": 5928,
+    "reports": 34,
+    "indicators": 6263,
     "malware": 874,
     "actors": 190,
     "campaigns": 63,
     "vulnerabilities": 1790,
-    "observables": 9314,
+    "observables": 9700,
     "watchlist_hits": 19
   },
   "brief": null,
@@ -20,11 +20,11 @@
   "counts_by_type": [
     {
       "name": "Observables",
-      "count": 9314
+      "count": 9700
     },
     {
       "name": "Indicators",
-      "count": 5928
+      "count": 6263
     },
     {
       "name": "Vulnerabilities",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Reports",
-      "count": 31
+      "count": 34
     },
     {
       "name": "Actors",
@@ -46,7 +46,7 @@
   "indicator_mix": [
     {
       "label": "Url",
-      "count": 4710
+      "count": 5045
     },
     {
       "label": "Ipv4-Addr",
@@ -71,12 +71,8 @@
   ],
   "series": [
     {
-      "date": "2026-11-07",
-      "count": 19
-    },
-    {
       "date": "2026-11-08",
-      "count": 341
+      "count": 38
     },
     {
       "date": "2026-11-09",
@@ -128,12 +124,31 @@
     },
     {
       "date": "2026-11-21",
-      "count": 356
+      "count": 393
+    },
+    {
+      "date": "2026-11-22",
+      "count": 301
     }
   ],
   "reports": [
     {
       "name": "ET Compromised IPs feed",
+      "published": "2026-11-21",
+      "confidence": 100
+    },
+    {
+      "name": "OpenPhish feed",
+      "published": "2026-11-21",
+      "confidence": 100
+    },
+    {
+      "name": "abuse.ch Feodo Tracker feed",
+      "published": "2026-11-21",
+      "confidence": 100
+    },
+    {
+      "name": "ET Compromised IPs feed",
       "published": "2026-11-20",
       "confidence": 100
     },
@@ -175,21 +190,6 @@
     {
       "name": "ET Compromised IPs feed",
       "published": "2026-11-12",
-      "confidence": 100
-    },
-    {
-      "name": "abuse.ch Feodo Tracker feed",
-      "published": "2026-11-11",
-      "confidence": 100
-    },
-    {
-      "name": "OpenPhish feed",
-      "published": "2026-11-11",
-      "confidence": 100
-    },
-    {
-      "name": "ET Compromised IPs feed",
-      "published": "2026-11-11",
       "confidence": 100
     }
   ],
