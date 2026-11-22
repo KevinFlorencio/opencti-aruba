@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T00:18:04.017076Z",
+  "generated_at": "2026-11-22T06:19:16.183938Z",
   "platform": {
     "status": "online",
     "version": "7.261103.0",
@@ -7,12 +7,12 @@
   },
   "kpis": {
     "reports": 34,
-    "indicators": 6263,
+    "indicators": 6273,
     "malware": 874,
     "actors": 190,
     "campaigns": 63,
     "vulnerabilities": 1790,
-    "observables": 9700,
+    "observables": 9723,
     "watchlist_hits": 19
   },
   "brief": null,
@@ -20,11 +20,11 @@
   "counts_by_type": [
     {
       "name": "Observables",
-      "count": 9700
+      "count": 9723
     },
     {
       "name": "Indicators",
-      "count": 6263
+      "count": 6273
     },
     {
       "name": "Vulnerabilities",
@@ -46,7 +46,7 @@
   "indicator_mix": [
     {
       "label": "Url",
-      "count": 5045
+      "count": 5055
     },
     {
       "label": "Ipv4-Addr",
@@ -72,7 +72,7 @@
   "series": [
     {
       "date": "2026-11-08",
-      "count": 38
+      "count": 26
     },
     {
       "date": "2026-11-09",
@@ -128,7 +128,7 @@
     },
     {
       "date": "2026-11-22",
-      "count": 301
+      "count": 311
     }
   ],
   "reports": [
